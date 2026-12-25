@@ -1,6 +1,6 @@
 # Third-party notices
 
-Dependencies are installed from npm; generated bundles and node_modules are not committed. Their notices and licenses must remain with redistributed copies where required. Original Money Lab source code is licensed under the MIT License; see LICENSE. Third-party components and media remain subject to their respective licenses and rights.
+Dependencies are installed from npm; generated bundles and node_modules are not committed. Their notices and licenses must remain with redistributed copies where required. No project-wide open-source license has been selected for original Money Lab material.
 
 ## ethers
 

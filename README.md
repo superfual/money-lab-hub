@@ -91,3 +91,7 @@ Music now uses original local MP3 loops with explicit tap-to-play and interrupti
 - `docs/`: architecture, limitations, public chain evidence and development notes.
 
 The GitHub hosting manifest intentionally omits the production Site identity. Production signing keys stay in runtime secret storage. [Earlier prototype notes](docs/development-history.md) preserve the development history; the current README and judge guide take precedence over older deployment-status descriptions.
+
+## License
+
+Original Money Lab source code is available under the [MIT License](LICENSE). Third-party components and media remain subject to their respective licenses and rights; see [Third-party notices](THIRD_PARTY_NOTICES.md).
